@@ -1,0 +1,9 @@
+# Real-Time Face Detection System Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+opencv-python>=4.5.0
+numpy>=1.19.0
+
+# Optional: For GPU acceleration (CUDA)
+# opencv-contrib-python-cuda>=4.5.0

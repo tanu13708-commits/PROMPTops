@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files (download separately)
+models/*.caffemodel
+
+# Saved faces (generated at runtime)
+saved_faces/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
